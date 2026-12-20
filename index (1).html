@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Portfolio – IT Teacher and Junior Cybersecurity Learner</title>
+<meta name="claude:search" content="Personal portfolio of an IT and computer science teacher moving into cybersecurity and networking. Lists skills by category, three hands-on projects (DDoS detection research, ESP32 RFID access control, networking labs) and teaching experience. Light, minimal CV-style page with placeholders for name and links.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  --bg:#f7f9fa; --surface:#ffffff; --ink:#14212b; --muted:#55646f; --line:#d9e1e6; --accent:#0b5f73; --tag-bg:#e4f1f4; --dot:#cfd9df; --ph:#9a5b00;
+  font-family:"Public Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){color-scheme:dark;--bg:#0e161c;--surface:#15212a;--ink:#e6eef3;--muted:#9bacb7;--line:#27373f;--accent:#6cc4d8;--tag-bg:#183540;--dot:#22323b;--ph:#f0b45a}
+}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0e161c;--surface:#15212a;--ink:#e6eef3;--muted:#9bacb7;--line:#27373f;--accent:#6cc4d8;--tag-bg:#183540;--dot:#22323b;--ph:#f0b45a}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.6}
+.hero{background-image:radial-gradient(var(--dot) 1.2px,transparent 1.2px);background-size:22px 22px;border-bottom:1px solid var(--line)}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+.hero .wrap{padding-top:64px;padding-bottom:56px}
+.name{font-size:.95rem;font-weight:600;color:var(--muted);margin:0 0 14px}
+h1{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:800;font-size:clamp(2rem,6.5vw,3.4rem);line-height:1.08;letter-spacing:-.02em;margin:0 0 18px;max-width:18em}
+.lead{max-width:36em;color:var(--muted);margin:0;font-size:1.08rem}
+.ph{color:var(--ph);font-weight:600}
+section{padding:44px 0;border-bottom:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:170px 1fr;gap:12px 36px}
+@media (max-width:640px){.grid{grid-template-columns:1fr}}
+h2{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-size:1.15rem;margin:0;font-weight:700}
+h2 small{display:block;font-family:"Public Sans",sans-serif;font-weight:400;font-size:.85rem;color:var(--muted);margin-top:4px}
+h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-size:1.15rem;margin:0 0 6px;font-weight:700}
+p{margin:0 0 12px;max-width:42em}
+ul{margin:0 0 12px;padding-left:1.1em;max-width:42em}
+li{margin-bottom:4px}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px 28px}
+.skills h3{font-size:.98rem;margin-bottom:4px}
+.skills ul{list-style:none;padding:0;margin:0;color:var(--muted);font-size:.95rem}
+.skills li{margin:0 0 2px}
+.proj{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);padding:18px 20px;margin-bottom:16px;border-radius:0 8px 8px 0}
+.tag{display:inline-block;font-size:.8rem;font-weight:600;background:var(--tag-bg);color:var(--accent);padding:2px 10px;border-radius:99px;margin-bottom:8px}
+.stack{font-size:.9rem;color:var(--muted);margin:0}
+.legend{font-size:.9rem;color:var(--muted)}
+.links a,.links span{display:inline-block;margin:0 18px 6px 0}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+footer{padding:28px 0 40px;color:var(--muted);font-size:.88rem}
+@media print{.hero{background:none}body{background:#fff;color:#000}.proj{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="name"><span class="ph">[Your Full Name]</span></p>
+    <h1>IT teacher building practical skills in cybersecurity and networking</h1>
+    <p class="lead">I teach computer science at a computer college and work on hands-on projects in network security, Python and embedded systems. I am looking for junior roles in cybersecurity, IT support and networking.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="grid" id="about">
+    <h2>About</h2>
+    <div>
+      <p>I like understanding how systems work, not just using them. When something fails, I look for the cause before looking for a fix.</p>
+      <p>At the college I prepare lesson plans and presentations and explain programming, networks and information security with practical examples. Outside of class I build small projects and study machine learning and linear algebra.</p>
+    </div>
+  </section>
+
+  <section class="grid" id="experience">
+    <h2>Experience<small>Paid, professional work</small></h2>
+    <div>
+      <h3>Computer Science / IT Teacher</h3>
+      <p class="stack">Computer college · <span class="ph">[City]</span> · <span class="ph">[Start year] – Present</span></p>
+      <ul>
+        <li>Teach programming fundamentals, algorithms and problem solving.</li>
+        <li>Teach computer networks and information security.</li>
+        <li>Write lesson plans and prepare educational presentations.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="grid" id="projects">
+    <h2>Projects<small>Academic and personal work, not paid employment</small></h2>
+    <div>
+      <div class="proj">
+        <span class="tag">Research</span>
+        <h3>Feature selection for DDoS detection</h3>
+        <p>Research into which traffic features work best for anomaly-based detection of DDoS attacks at OSI layers 3 and 4. Covers traffic analysis, feature extraction and anomaly detection in Python.</p>
+        <p class="stack">Python · NumPy · network traffic analysis</p>
+      </div>
+      <div class="proj">
+        <span class="tag">Prototype</span>
+        <h3>ESP32 RFID access control</h3>
+        <p>A working access-control prototype. An RC522 reader sends card data over Wi-Fi with HTTP requests to a server, which decides whether to grant access. The device then drives a relay and gives feedback with LEDs and a buzzer.</p>
+        <p class="stack">ESP32 · RC522 · HTTP · Flask server · relay</p>
+      </div>
+      <div class="proj">
+        <span class="tag">Lab work</span>
+        <h3>Networking and security labs</h3>
+        <p>Practical exercises in Cisco Packet Tracer: configuring networks, troubleshooting, and exploring security technologies and protocols.</p>
+        <p class="stack">Cisco Packet Tracer · VLAN · NAT · DHCP · subnetting</p>
+      </div>
+      <p class="legend">Repository links: <span class="ph">[GitHub URL for each project]</span></p>
+    </div>
+  </section>
+
+  <section class="grid" id="skills">
+    <h2>Skills<small>Grouped by area</small></h2>
+    <div class="skills">
+      <div><h3>Cybersecurity</h3><ul><li>Information security fundamentals</li><li>Network security</li><li>DDoS detection and analysis</li><li>IDS/IPS, SIEM, EDR, NDR concepts</li><li>Cryptography basics</li><li>Authentication and access control</li></ul></div>
+      <div><h3>Programming</h3><ul><li>Python, C++</li><li>NumPy</li><li>Flask</li><li>Linux and command line</li><li>Git, GitLab</li></ul></div>
+      <div><h3>Networking</h3><ul><li>TCP/IP, OSI model</li><li>VLAN, NAT, DHCP</li><li>IP addressing, subnetting</li><li>Cisco Packet Tracer</li><li>Troubleshooting</li></ul></div>
+      <div><h3>Hardware and IoT</h3><ul><li>ESP32, Arduino</li><li>RFID/NFC, RC522</li><li>Embedded systems</li></ul></div>
+      <div><h3>AI and data</h3><ul><li>Machine learning fundamentals</li><li>Anomaly detection</li><li>Data analysis with Python</li><li>Linear algebra for ML</li></ul></div>
+    </div>
+  </section>
+
+  <section class="grid" id="learning">
+    <h2>Currently learning<small>Self-study</small></h2>
+    <div>
+      <p>Machine learning and linear algebra, applied AI for security, and English for the IELTS exam.</p>
+      <p class="legend">Certificates: <span class="ph">[add only the ones you hold]</span></p>
+    </div>
+  </section>
+
+  <section class="grid" id="contact" style="border-bottom:0">
+    <h2>Contact</h2>
+    <div class="links">
+      <span><span class="ph">[email address]</span></span>
+      <span>GitHub: <span class="ph">[github.com/username]</span></span>
+      <span>LinkedIn: <span class="ph">[linkedin.com/in/username]</span></span>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">Details in orange are placeholders to replace before sharing.</div></footer>
+</body>
+</html>
